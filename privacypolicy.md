@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 11 November 2026.*
+*Last updated 1 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -46,7 +46,7 @@ directly under [Google's privacy policy](https://policies.google.com/privacy):
 **Your rights.** The developer holds no personal data about you from the
 app. If you write for support, your email is used only to answer you and
 is deleted when no longer needed. For questions or requests under the
-GDPR, contact: **andmeasure@gmail.com**.
+GDPR, contact: **support@andmeasure.app**.
 
 **Changes.** Changes to this policy are published on this page with a new
 date.
