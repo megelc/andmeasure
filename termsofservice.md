@@ -1,6 +1,6 @@
 # AndMeasure terms of service
 
-*Last updated 26 November 2026.*
+*Last updated 1 December 2026.*
 
 These terms apply when you use the AndMeasure app for Android and when
 you buy AndMeasure Pro. Please read them. By using the app you accept
@@ -13,7 +13,7 @@ AndMeasure is made and sold by a private individual in Denmark, not a
 company:
 
 - **Mikkel Christensen**
-- Email: **andmeasure@gmail.com**
+- Email: **support@andmeasure.app**
 
 The trader's postal address is shown in the app's Google Play store
 listing.
@@ -80,7 +80,7 @@ confirmation of the order from Google Play by email.
 - Within 48 hours of buying, you can ask Google Play for a refund
   directly: see [Google Play's refund help](https://support.google.com/googleplay/answer/2479637).
 - After that, or if Google declines, write to us at
-  **andmeasure@gmail.com** with your Google Play order number (it
+  **support@andmeasure.app** with your Google Play order number (it
   starts with "GPA."). We look at every request and refund through
   Google Play when it is reasonable.
 
@@ -92,7 +92,7 @@ them.
 the rights the law gives you for faulty digital content, including in
 Denmark the rules in the Sale of Goods Act (købeloven), normally for two
 years. These terms do not limit those rights. Please write to us first
-at **andmeasure@gmail.com**, and we will try to fix it or refund you.
+at **support@andmeasure.app**, and we will try to fix it or refund you.
 
 ## 5. Measurements and accuracy
 
@@ -165,7 +165,7 @@ keep the protection of the mandatory consumer laws of the country where
 you live.
 
 If you have a complaint, please write to us first at
-**andmeasure@gmail.com**. If we cannot agree, a consumer can complain to
+**support@andmeasure.app**. If we cannot agree, a consumer can complain to
 the Danish Consumer Complaints Board (Forbrugerklagenævnet) through
 [Nævnenes Hus](https://naevneneshus.dk), or, if you live elsewhere in the
 EU, get help from the
@@ -175,4 +175,4 @@ courts where you live if your local law gives you that right.
 
 ## 11. Contact
 
-Questions about these terms: **andmeasure@gmail.com**.
+Questions about these terms: **support@andmeasure.app**.
