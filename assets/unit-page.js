@@ -45,7 +45,7 @@
   var DIGIT_ZEROS = [0x0966, 0x09E6, 0x0BE6, 0x0DE6, 0x1040];
 
   function toLatinDigits(text) {
-    return text.replace(/[०-९০-৯௦-௯෦-෯၀-၉]/g, function (c) {
+    return text.replace(/[\u0966-\u096F\u09E6-\u09EF\u0BE6-\u0BEF\u0DE6-\u0DEF\u1040-\u1049]/g, function (c) {
       var code = c.charCodeAt(0);
       for (var i = 0; i < DIGIT_ZEROS.length; i++) {
         if (code >= DIGIT_ZEROS[i] && code <= DIGIT_ZEROS[i] + 9) return String(code - DIGIT_ZEROS[i]);
@@ -57,7 +57,7 @@
   // As on the land unit converter: grouping commas ("1,00,000") are
   // dropped, and a single other comma is a decimal comma ("2,5").
   function parseAmount(text) {
-    var t = toLatinDigits(text).replace(/[\s ']/g, '');
+    var t = toLatinDigits(text).replace(/[\s\u00A0']/g, '');
     if (/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d+)?$/.test(t)) {
       t = t.replace(/,/g, '');
     } else if (/^\d*,\d*$/.test(t)) {
@@ -100,8 +100,8 @@
       return;
     }
     if (isNaN(each) || each === 0) {
-      status.textContent = custom && custom.value.trim() !== ''
-          ? 'That is not a number. Type the square feet like 1000' : '';
+      status.textContent = !custom || custom.value.trim() === '' ? ''
+          : each === 0 ? 'Type a size bigger than 0' : 'That is not a number. Type the square feet like 1000';
       return;
     }
     status.textContent = '';

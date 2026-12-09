@@ -92,10 +92,10 @@ permalink: /bigha-to-square-feet/
 <h3>How many bigha are in a hectare?</h3>
 <p>7.475 bigha of 14,400 ft², 3.95 pucca bigha, 4.94 bigha of 4 kanal, and 12.36 bigha in Himachal Pradesh.</p>
 <h3>Why is a bigha different in every state?</h3>
-<p>It is an old local unit, made of local sub-units: katha, biswa, guntha or kanal, each of which also differs from place to place. Official records today often give hectares or acres, or a state's own units such as kanal and marla, beside the old local ones.</p>
+<p>It is an old local unit, made of local sub-units such as katha, biswa or kanal, and some of those also differ from place to place. Official records today often give hectares or acres, or a state's own units such as kanal and marla, beside the old local ones.</p>
 <h3>How do I find the area of my land in bigha?</h3>
 <p>Measure it, then convert. In <a href="{{ '/measure-area-on-google-maps/' | relative_url }}">how to measure land area on a map</a> there are three ways, from a phone or a computer. AndMeasure on Android gives the area in acres or square feet, and in the 14,400 ft² bigha; use this page for any other bigha.</p>
-<p>For the other land units, acre, guntha, cent, marla, kanal and ground, see the <a href="{{ '/land-unit-converter/' | relative_url }}">land unit converter</a>.</p>
+<p>The katha differs by state as well: see <a href="{{ '/katha-to-square-feet/' | relative_url }}">katha to square feet</a>. The other land units have pages of their own: <a href="{{ '/guntha-to-square-feet/' | relative_url }}">guntha</a>, <a href="{{ '/cent-to-square-feet/' | relative_url }}">cent</a>, <a href="{{ '/marla-to-square-feet/' | relative_url }}">marla</a>, <a href="{{ '/kanal-to-square-feet/' | relative_url }}">kanal</a>, <a href="{{ '/perch-to-square-feet/' | relative_url }}">perch</a> and <a href="{{ '/ground-to-square-feet/' | relative_url }}">ground</a>, or convert between all of them in the <a href="{{ '/land-unit-converter/' | relative_url }}">land unit converter</a>.</p>
 
 <script>
 (function () {
@@ -115,7 +115,7 @@ permalink: /bigha-to-square-feet/
   var DIGIT_ZEROS = [0x0966, 0x09E6, 0x0BE6, 0x0DE6, 0x1040];
 
   function toLatinDigits(text) {
-    return text.replace(/[०-९০-৯௦-௯෦-෯၀-၉]/g, function (c) {
+    return text.replace(/[\u0966-\u096F\u09E6-\u09EF\u0BE6-\u0BEF\u0DE6-\u0DEF\u1040-\u1049]/g, function (c) {
       var code = c.charCodeAt(0);
       for (var i = 0; i < DIGIT_ZEROS.length; i++) {
         if (code >= DIGIT_ZEROS[i] && code <= DIGIT_ZEROS[i] + 9) return String(code - DIGIT_ZEROS[i]);
@@ -127,7 +127,7 @@ permalink: /bigha-to-square-feet/
   // As on the land unit converter: grouping commas ("1,00,000") are
   // dropped, and a single other comma is a decimal comma ("2,5").
   function parseAmount(text) {
-    var t = toLatinDigits(text).replace(/[\s ']/g, '');
+    var t = toLatinDigits(text).replace(/[\s\u00A0']/g, '');
     if (/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d+)?$/.test(t)) {
       t = t.replace(/,/g, '');
     } else if (/^\d*,\d*$/.test(t)) {
