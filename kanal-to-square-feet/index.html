@@ -1,0 +1,101 @@
+---
+layout: default
+title: "Kanal to Square Feet, Marla and Acre: Converter"
+description: "1 kanal = 20 marla = 5,445 square feet in land records, or 4,500 ft² with the 225 ft² housing marla. 8 kanal make an acre. Convert kanal here."
+permalink: /kanal-to-square-feet/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AndMeasure",
+      "item": "https://andmeasure.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Land unit converter",
+      "item": "https://andmeasure.app/land-unit-converter/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kanal to square feet",
+      "item": "https://andmeasure.app/kanal-to-square-feet/"
+    }
+  ]
+}
+</script>
+
+<h1>Kanal to square feet</h1>
+<p>A kanal (<span lang="hi">कनाल</span>, <span lang="pa">ਕਨਾਲ</span>, <span lang="ur">کنال</span>) is 20 marla. In land records in Punjab, Haryana, Himachal Pradesh, Jammu and Kashmir and Pakistan that is <strong>5,445 square feet</strong> (605 square yards, 505.86 m²), an eighth of an acre. Where plots are sold in the smaller 225 ft² marla, a kanal is <strong>4,500 square feet</strong>, and 5,000 with a 250 ft² marla.</p>
+
+<form class="converter" id="converter" action="#" onsubmit="return false" data-unit="kanal" data-out="ft2,yd2,m2,x20:Marla,acre,ha">
+  <div class="converter-inputs">
+    <div class="field-amount">
+      <label for="amount">Kanal</label>
+      <input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1">
+    </div>
+    <div class="field-unit">
+      <label for="size">Which kanal</label>
+      <select id="size" name="size">
+        <option value="5445" selected>Revenue kanal, 5,445 ft² (land records)</option>
+        <option value="4500">Housing kanal, 4,500 ft²</option>
+        <option value="5000">Housing kanal, 5,000 ft²</option>
+        <option value="other">Another size…</option>
+      </select>
+    </div>
+    <div class="field-amount" id="custom-field" hidden>
+      <label for="custom">Square feet in your kanal</label>
+      <input id="custom" name="custom" type="text" inputmode="decimal" autocomplete="off" placeholder="for example 1000">
+    </div>
+  </div>
+  <p class="converter-note" id="per" aria-live="polite">One kanal here is 5,445 ft².</p>
+  <p class="converter-status" id="status" role="status"></p>
+  <ul class="converter-results" id="results">
+    <li><span>Square feet</span><span class="val">5,445</span></li>
+    <li><span>Square yards (gaj)</span><span class="val">605</span></li>
+    <li><span>Square meters</span><span class="val">505.8571</span></li>
+    <li><span>Marla</span><span class="val">20</span></li>
+    <li><span>Acre</span><span class="val">0.125</span></li>
+    <li><span>Hectare</span><span class="val">0.05059</span></li>
+  </ul>
+  <p class="converter-note">The marla here are of the same kind as the kanal chosen.</p>
+</form>
+
+<div class="cta-box">
+  <p><strong>Measure the plot itself.</strong> Tap its corners on the satellite map, or walk round it with GPS (Pro, with the first walk free), and AndMeasure gives the area in kanal, or any of 14 other units.</p>
+  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.megelc.andmeasure"><img src="{{ '/assets/google-play-badge.png' | relative_url }}" alt="Get it on Google Play" width="207" height="80" loading="lazy"></a>
+</div>
+
+<h2>Kanal in square feet and acres</h2>
+<table class="numbers">
+  <thead><tr><th>Kanal</th><th>Revenue (5,445 ft²)</th><th>Housing (4,500 ft²)</th><th>Acre (revenue)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>1 kanal</strong></td><td>5,445 ft²</td><td>4,500 ft²</td><td>0.125</td></tr>
+    <tr><td><strong>2 kanal</strong></td><td>10,890 ft²</td><td>9,000 ft²</td><td>0.25</td></tr>
+    <tr><td><strong>4 kanal</strong></td><td>21,780 ft²</td><td>18,000 ft²</td><td>0.5</td></tr>
+    <tr><td><strong>8 kanal</strong></td><td>43,560 ft²</td><td>36,000 ft²</td><td>1</td></tr>
+    <tr><td><strong>16 kanal</strong></td><td>87,120 ft²</td><td>72,000 ft²</td><td>2</td></tr>
+  </tbody>
+</table>
+<p>8 kanal make an acre, and 1 hectare = 19.77 kanal. Larger holdings in Punjab and Haryana are often given as kanal and marla together, such as "3 kanal 5 marla": with revenue units that is 3 × 5,445 + 5 × 272.25 = 17,696.25 ft².</p>
+<p class="small">From <a href="https://en.wikipedia.org/wiki/Marla_(unit)">Wikipedia's article on the marla</a> and Pakistani and Indian property guides.</p>
+
+<h2>Questions</h2>
+<h3>How many square feet is 1 kanal?</h3>
+<p>5,445 square feet in land records. With the 225 ft² marla used by many housing schemes, 4,500 square feet; with a 250 ft² marla, 5,000.</p>
+<h3>How many marla are in a kanal?</h3>
+<p>20.</p>
+<h3>How many kanal are in an acre?</h3>
+<p>8, with revenue units.</p>
+<h3>How many kanal are in a hectare?</h3>
+<p>19.77.</p>
+
+<p>Other land units: <a href="{{ '/guntha-to-square-feet/' | relative_url }}">guntha</a>, <a href="{{ '/cent-to-square-feet/' | relative_url }}">cent</a>, <a href="{{ '/marla-to-square-feet/' | relative_url }}">marla</a>, <a href="{{ '/perch-to-square-feet/' | relative_url }}">perch</a>, <a href="{{ '/katha-to-square-feet/' | relative_url }}">katha</a>, <a href="{{ '/ground-to-square-feet/' | relative_url }}">ground</a>, <a href="{{ '/bigha-to-square-feet/' | relative_url }}">bigha</a>. Or convert between all of them in the <a href="{{ '/land-unit-converter/' | relative_url }}">land unit converter</a>, and see <a href="{{ '/measure-area-on-google-maps/' | relative_url }}">how to measure land area on a map</a>.</p>
+
+<script src="{{ '/assets/unit-page.js' | relative_url }}"></script>
