@@ -205,3 +205,8 @@ details p { margin: 10px 0 0; font-size: 17px; line-height: 1.65; color: var(--i
 .cta-box p { margin: 0; color: var(--navy-text); flex: 1 1 280px; }
 .cta-box strong { color: #FFFFFF; }
 .cta-box .play-badge { margin-left: -12px; }
+.prose table.numbers { font-size: 16px; }
+.prose table.numbers td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.prose table.numbers th { vertical-align: bottom; }
+.prose table.numbers td:not(:first-child) { text-align: right; }
+.pills .local a { color: inherit; text-underline-offset: 3px; }
