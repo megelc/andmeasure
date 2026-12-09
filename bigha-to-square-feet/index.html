@@ -1,0 +1,185 @@
+---
+layout: default
+title: "Bigha to Square Feet: Bigha Size by State, and a Converter"
+description: "How many square feet in a bigha? It depends on the state: 14,400 in West Bengal and Assam, 27,225 for a pucca bigha, 8,712 in Himachal. Convert any bigha to acres, hectares and square feet."
+permalink: /bigha-to-square-feet/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "AndMeasure", "item": "https://andmeasure.app/" },
+    { "@type": "ListItem", "position": 2, "name": "Bigha to square feet", "item": "https://andmeasure.app/bigha-to-square-feet/" }
+  ]
+}
+</script>
+
+<h1>Bigha to square feet, state by state</h1>
+<p>A bigha has no single size. In West Bengal, Assam and Bangladesh it is 14,400 square feet. A pucca bigha in Rajasthan, Bihar or eastern Uttar Pradesh is almost twice that, 27,225 square feet. In Himachal Pradesh it is 8,712, and in parts of western Uttar Pradesh and the hills of Uttarakhand only about 6,806. Pick the bigha used where your land is, or type its size, and convert.</p>
+
+<form class="converter" id="converter" action="#" onsubmit="return false">
+  <div class="converter-inputs">
+    <div class="field-amount">
+      <label for="amount">Bigha</label>
+      <input id="amount" name="amount" type="text" inputmode="decimal" autocomplete="off" value="1">
+    </div>
+    <div class="field-unit">
+      <label for="size">Which bigha</label>
+      <select id="size" name="size">
+        <option value="14400" selected>West Bengal, Assam, Bangladesh</option>
+        <option value="27225">Rajasthan, Bihar, east UP (pucca)</option>
+        <option value="21780">Punjab, Haryana</option>
+        <option value="17424">Rajasthan (kachha), Gujarat, Uttarakhand plains</option>
+        <option value="12000">Madhya Pradesh</option>
+        <option value="9075">Western UP, some districts (6⅔ biswa)</option>
+        <option value="8712">Himachal Pradesh</option>
+        <option value="6806.25">Western UP, Uttarakhand hills</option>
+        <option value="72900">Nepal</option>
+        <option value="other">Another size…</option>
+      </select>
+    </div>
+    <div class="field-amount" id="custom-field" hidden>
+      <label for="custom">Square feet in your bigha</label>
+      <input id="custom" name="custom" type="text" inputmode="decimal" autocomplete="off" placeholder="for example 20000">
+    </div>
+  </div>
+  <p class="converter-note" id="per">One bigha here is 14,400 ft².</p>
+  <p class="converter-status" id="status" role="status"></p>
+  <ul class="converter-results" id="results">
+    <li><span>Square feet</span><span class="val">14,400</span></li>
+    <li><span>Square yards (gaj)</span><span class="val">1,600</span></li>
+    <li><span>Square meters</span><span class="val">1,337.8</span></li>
+    <li><span>Acre</span><span class="val">0.3306</span></li>
+    <li><span>Hectare</span><span class="val">0.1338</span></li>
+    <li><span>Guntha</span><span class="val">13.22</span></li>
+    <li><span>Cent (decimal)</span><span class="val">33.06</span></li>
+  </ul>
+  <p class="converter-note">The sizes are the ones most often used in each state. Some districts, and some old records, use others: check the size in your land record or with the local revenue office.</p>
+</form>
+
+<div class="cta-box">
+  <p><strong>Measure the field itself.</strong> Tap its corners on the satellite map, or walk round it with GPS, and AndMeasure gives the area in acres, hectares, guntha, cent and more. Its bigha is the 14,400 ft² one; for another bigha, measure in square feet and convert here.</p>
+  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.megelc.andmeasure"><img src="{{ '/assets/google-play-badge.png' | relative_url }}" alt="Get it on Google Play" width="207" height="80" loading="lazy"></a>
+</div>
+
+<h2>Bigha size by state</h2>
+<table class="facts">
+  <thead><tr><th>Where</th><th>1 bigha</th></tr></thead>
+  <tbody>
+    <tr><td><strong>West Bengal, Bangladesh</strong><br><span class="where">20 katha of 720 ft²</span></td><td>14,400 ft² = 1,600 gaj = 0.3306 acre</td></tr>
+    <tr><td><strong>Assam</strong><br><span class="where">5 katha of 2,880 ft²</span></td><td>14,400 ft² = 1,600 gaj = 0.3306 acre</td></tr>
+    <tr><td><strong>Bihar, Jharkhand</strong><br><span class="where">20 katha of 1,361.25 ft². The katha is larger in some districts, so the bigha is too.</span></td><td>27,225 ft² = 3,025 gaj = 0.625 acre</td></tr>
+    <tr><td><strong>Uttar Pradesh, east and Lucknow</strong><br><span class="where">20 biswa of 1,361.25 ft², often rounded to 27,000 ft²</span></td><td>27,225 ft² = 3,025 gaj = 0.625 acre</td></tr>
+    <tr><td><strong>Uttar Pradesh, west</strong><br><span class="where">5 biswa of 1,361.25 ft²; 6⅔ biswa (9,075 ft²) in some districts</span></td><td>6,806.25 ft² = 756.25 gaj = 0.156 acre</td></tr>
+    <tr><td><strong>Rajasthan, pucca bigha</strong><br><span class="where">20 biswa; a square of 165 × 165 feet</span></td><td>27,225 ft² = 3,025 gaj = 0.625 acre</td></tr>
+    <tr><td><strong>Rajasthan, kachha bigha</strong><br><span class="where">16 biswa of 1,089 ft²</span></td><td>17,424 ft² = 1,936 gaj = 0.4 acre</td></tr>
+    <tr><td><strong>Gujarat (vigha)</strong><br><span class="where">16 guntha of 1,089 ft²</span></td><td>17,424 ft² = 1,936 gaj = 0.4 acre</td></tr>
+    <tr><td><strong>Punjab, Haryana</strong><br><span class="where">4 kanal, or 80 marla; land records there mostly use kanal and marla</span></td><td>21,780 ft² = 2,420 gaj = 0.5 acre</td></tr>
+    <tr><td><strong>Madhya Pradesh</strong><br><span class="where">20 katha of 600 ft²</span></td><td>12,000 ft² = 1,333 gaj = 0.2755 acre</td></tr>
+    <tr><td><strong>Himachal Pradesh</strong><br><span class="where">5 bigha make an acre</span></td><td>8,712 ft² = 968 gaj = 0.2 acre</td></tr>
+    <tr><td><strong>Uttarakhand</strong><br><span class="where">Hills 6,806.25 ft²; plains 17,424 ft² (0.4 acre)</span></td><td>6,806.25 ft² = 756.25 gaj = 0.156 acre</td></tr>
+    <tr><td><strong>Nepal (Terai)</strong><br><span class="where">20 kattha of about 3,645 ft²</span></td><td>72,900 ft² = 6,772.63 m² = 1.67 acre</td></tr>
+  </tbody>
+</table>
+<p class="small">From the <a href="https://en.wikipedia.org/wiki/Bigha">Wikipedia article on the bigha</a> and the units the states' land records use. Sizes differ within states too, so treat these as the usual values, not the size of a particular plot.</p>
+
+<h2>Questions</h2>
+<h3>How many square feet are in 1 bigha?</h3>
+<p>Between about 6,800 and 27,225 in India, depending on the state, and 72,900 in Nepal. The most common sizes are 14,400 ft² (West Bengal, Assam, Bangladesh) and 27,225 ft² (the pucca bigha of Rajasthan, Bihar and eastern Uttar Pradesh).</p>
+<h3>How many bigha are in an acre?</h3>
+<p>3.025 bigha of 14,400 ft², 1.6 pucca bigha of 27,225 ft², 2 bigha in Punjab and Haryana, 2.5 kachha bigha, and 5 bigha in Himachal Pradesh.</p>
+<h3>How many bigha are in a hectare?</h3>
+<p>7.475 bigha of 14,400 ft², 3.95 pucca bigha, 4.94 bigha in Punjab and Haryana, and 12.36 bigha in Himachal Pradesh.</p>
+<h3>Why is a bigha different in every state?</h3>
+<p>It is an old local unit, made of local sub-units: katha, biswa, guntha or kanal, each of which also differs from place to place. Official records today are mostly kept in hectares or acres, with the local unit beside them.</p>
+<h3>How do I find the area of my land in bigha?</h3>
+<p>Measure it, then convert. In <a href="{{ '/measure-area-on-google-maps/' | relative_url }}">how to measure land area on a map</a> there are three ways, from a phone or a computer. AndMeasure on Android gives the area in acres or square feet, and in the 14,400 ft² bigha; use this page for any other bigha.</p>
+<p>For the other land units, acre, guntha, cent, marla, kanal and ground, see the <a href="{{ '/land-unit-converter/' | relative_url }}">land unit converter</a>.</p>
+
+<script>
+(function () {
+  var M2_PER_FT2 = 0.09290304;
+  var OUT = [
+    ['Square feet', 1], ['Square yards (gaj)', 9], ['Square meters', 1 / M2_PER_FT2],
+    ['Acre', 43560], ['Hectare', 1e4 / M2_PER_FT2], ['Guntha', 1089], ['Cent (decimal)', 435.6]
+  ];
+  var amount = document.getElementById('amount');
+  var size = document.getElementById('size');
+  var customField = document.getElementById('custom-field');
+  var custom = document.getElementById('custom');
+  var results = document.getElementById('results');
+  var status = document.getElementById('status');
+
+  // Digits in Devanagari, Bengali, Tamil, Sinhala and Burmese, read as 0-9.
+  var DIGIT_ZEROS = [0x0966, 0x09E6, 0x0BE6, 0x0DE6, 0x1040];
+
+  function toLatinDigits(text) {
+    return text.replace(/[०-९০-৯௦-௯෦-෯၀-၉]/g, function (c) {
+      var code = c.charCodeAt(0);
+      for (var i = 0; i < DIGIT_ZEROS.length; i++) {
+        if (code >= DIGIT_ZEROS[i] && code <= DIGIT_ZEROS[i] + 9) return String(code - DIGIT_ZEROS[i]);
+      }
+      return c;
+    });
+  }
+
+  // As on the land unit converter: grouping commas ("1,00,000") are
+  // dropped, and a single other comma is a decimal comma ("2,5").
+  function parseAmount(text) {
+    var t = toLatinDigits(text).replace(/[\s ']/g, '');
+    if (/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d+)?$/.test(t)) {
+      t = t.replace(/,/g, '');
+    } else if (/^\d*,\d*$/.test(t)) {
+      t = t.replace(',', '.');
+    }
+    if (!/^(\d+\.?\d*|\.\d+)$/.test(t)) return NaN;
+    var value = Number(t);
+    return isFinite(value) ? value : NaN;
+  }
+
+  function fmt(x) {
+    var a = Math.abs(x);
+    if (a === 0) return '0';
+    if (a < 0.000001) return x.toExponential(3);
+    if (a < 1) return x.toLocaleString('en-US', { maximumSignificantDigits: 4 });
+    return x.toLocaleString('en-US', { maximumFractionDigits: a >= 1000 ? 2 : 4 });
+  }
+
+  function render() {
+    customField.hidden = size.value !== 'other';
+    var per = size.value === 'other' ? parseAmount(custom.value) : Number(size.value);
+    document.getElementById('per').textContent = isNaN(per) || per === 0
+        ? 'Type the size of a bigha where your land is, in square feet.'
+        : 'One bigha here is ' + fmt(per) + ' ft².';
+    results.textContent = '';
+    var value = parseAmount(amount.value);
+    if (isNaN(value)) {
+      status.textContent = amount.value.trim() === '' ? 'Type a number of bigha, for example 2.5' : 'That is not a number. Type it like 2.5 or 1,000';
+      return;
+    }
+    if (isNaN(per) || per === 0) {
+      status.textContent = '';
+      return;
+    }
+    status.textContent = '';
+    var ft2 = value * per;
+    OUT.forEach(function (u) {
+      var li = document.createElement('li');
+      var name = document.createElement('span');
+      name.textContent = u[0];
+      var val = document.createElement('span');
+      val.className = 'val';
+      val.textContent = fmt(ft2 / u[1]);
+      li.appendChild(name);
+      li.appendChild(val);
+      results.appendChild(li);
+    });
+  }
+
+  amount.addEventListener('input', render);
+  size.addEventListener('change', render);
+  custom.addEventListener('input', render);
+  render();
+})();
+</script>

@@ -110,7 +110,7 @@ h2 { margin: 0 0 12px; font-size: clamp(30px, 4.5vw, 40px); line-height: 1.15; f
 .pills .local { background: var(--accent); color: var(--ink); font-weight: 600; }
 .pills .std { border: 1px solid #7FA6BF; color: #FFFFFF; }
 .units h3 { margin: 32px 0 0; font-size: 18px; font-weight: 700; }
-.units-cta { margin: 28px 0 0; }
+.units-cta { margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 12px; }
 .btn-light { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 12px; background: #FFFFFF; color: var(--navy) !important; font-weight: 700; text-decoration: none; }
 .btn-light:hover { background: var(--navy-text); text-decoration: underline; }
 
@@ -197,6 +197,10 @@ details p { margin: 10px 0 0; font-size: 17px; line-height: 1.65; color: var(--i
 .prose table.facts { display: table; width: 100%; font-size: 16px; }
 .prose table.facts td:last-child { font-variant-numeric: tabular-nums; min-width: 9em; }
 .prose table.facts .where { font-size: 15px; color: var(--ink-3); }
+.prose p.small { font-size: 15px; color: var(--ink-3); }
+.prose .shot { float: right; width: 200px; margin: 0 0 16px 24px; }
+.prose .shot img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+@media (max-width: 560px) { .prose .shot { float: none; margin: 0 auto 16px; } }
 .cta-box { margin: 40px 0 0; padding: 24px; border-radius: 20px; background: var(--navy); color: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .cta-box p { margin: 0; color: var(--navy-text); flex: 1 1 280px; }
 .cta-box strong { color: #FFFFFF; }
