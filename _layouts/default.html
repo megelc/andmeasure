@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="{% if page.lang == 'hi' %}hi{% else %}en{% endif %}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,11 +7,13 @@
 {% if page.description %}<meta name="description" content="{{ page.description | escape }}">
 {% endif %}{% if page.noindex %}<meta name="robots" content="noindex">
 {% else %}<link rel="canonical" href="https://andmeasure.app{{ page.url }}">
-{% endif %}
-<meta name="theme-color" content="#003B5C">
+{% endif %}{% if page.alt_hi %}<link rel="alternate" hreflang="en" href="https://andmeasure.app{{ page.alt_en }}">
+<link rel="alternate" hreflang="hi" href="https://andmeasure.app{{ page.alt_hi }}">
+<link rel="alternate" hreflang="x-default" href="https://andmeasure.app{{ page.alt_en }}">
+{% endif %}<meta name="theme-color" content="#003B5C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AndMeasure">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="{% if page.lang == 'hi' %}hi_IN{% else %}en_US{% endif %}">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 {% if page.description %}<meta property="og:description" content="{{ page.description | escape }}">
 {% endif %}<meta property="og:url" content="https://andmeasure.app{{ page.url }}">
@@ -27,29 +29,60 @@
 <link rel="stylesheet" href="{{ '/assets/site.css?v=20261210' | relative_url }}">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{% if page.lang == 'hi' %}सीधे सामग्री पर जाएँ{% else %}Skip to content{% endif %}</a>
 
 <header class="site-header dark">
   <div class="wrap">
-    <a class="brand" href="{{ '/' | relative_url }}">
+    <a class="brand" href="{% if page.lang == 'hi' %}{{ '/hi/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
       <img src="{{ '/assets/icon-192.png' | relative_url }}" alt="" width="40" height="40">
       <span>AndMeasure</span>
     </a>
+{% if page.lang == 'hi' %}
+    <nav class="site-nav" aria-label="मुख्य">
+      <a href="{{ '/hi/#modes' | relative_url }}">सुविधाएँ</a>
+      <a href="{{ '/hi/#units' | relative_url }}">ज़मीन की इकाइयाँ</a>
+      <a href="{{ '/hi/#pro' | relative_url }}">मुफ़्त और Pro</a>
+      <a href="{{ '/land-unit-converter/' | relative_url }}">इकाई कन्वर्टर</a>
+      <a href="{{ '/hi/#faq' | relative_url }}">सवाल</a>
+      <a href="{{ page.alt_en | relative_url }}" lang="en" hreflang="en">English</a>
+{% else %}
     <nav class="site-nav" aria-label="Main">
       <a href="{{ '/#modes' | relative_url }}">Features</a>
       <a href="{{ '/#units' | relative_url }}">Land units</a>
       <a href="{{ '/#pro' | relative_url }}">Free and Pro</a>
       <a href="{{ '/land-unit-converter/' | relative_url }}"{% if page.url == '/land-unit-converter/' %} aria-current="page"{% endif %}>Unit converter</a>
       <a href="{{ '/#faq' | relative_url }}">Questions</a>
+{% if page.alt_hi %}      <a href="{{ page.alt_hi | relative_url }}" lang="hi" hreflang="hi">हिन्दी</a>
+{% endif %}{% endif %}
     </nav>
   </div>
 </header>
 
 <main id="main" class="wrap prose">
-<a class="back" href="{{ '/' | relative_url }}">← AndMeasure home</a>
+{% if page.lang == 'hi' %}<a class="back" href="{{ '/hi/' | relative_url }}">← AndMeasure हिन्दी होम</a>{% else %}<a class="back" href="{{ '/' | relative_url }}">← AndMeasure home</a>{% endif %}
 {{ content }}
 </main>
 
+{% if page.lang == 'hi' %}
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="footer-name">AndMeasure</div>
+      <div>डेनमार्क के Mikkel Christensen ने बनाया</div>
+      <div>सहायता: <a href="mailto:support@andmeasure.app">support@andmeasure.app</a></div>
+    </div>
+    <nav aria-label="फ़ुटर">
+      <a href="https://play.google.com/store/apps/details?id=com.megelc.andmeasure">Google Play</a>
+      <a href="{{ '/land-unit-converter/' | relative_url }}">इकाई कन्वर्टर (अंग्रेज़ी में)</a>
+      <a href="{{ '/bigha-to-square-feet/' | relative_url }}">राज्य के हिसाब से बीघा</a>
+      <a href="{{ '/hi/mobile-se-jamin-kaise-nape/' | relative_url }}">मोबाइल से जमीन कैसे नापें</a>
+      <a href="{{ '/privacypolicy.html' | relative_url }}">गोपनीयता नीति</a>
+      <a href="{{ '/termsofservice.html' | relative_url }}">सेवा की शर्तें</a>
+    </nav>
+    <p class="legal">Google Play और Google Play लोगो, Google Maps और Google Earth, Google LLC के ट्रेडमार्क हैं। AndMeasure को Google ने नहीं बनाया है।</p>
+  </div>
+</footer>
+{% else %}
 <footer class="site-footer">
   <div class="wrap">
     <div>
@@ -68,5 +101,6 @@
     <p class="legal">Google Play and the Google Play logo, Google Maps and Google Earth are trademarks of Google LLC. AndMeasure is not made by Google.</p>
   </div>
 </footer>
+{% endif %}
 </body>
 </html>
