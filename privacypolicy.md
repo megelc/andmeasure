@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 1 December 2026.*
+*Last updated 10 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -40,6 +40,14 @@ directly under [Google's privacy policy](https://policies.google.com/privacy):
   not see your payment details. Google gives the developer the order
   details shown in Play Console (such as the order number, country and
   price), which are used only to handle the purchase, refunds and support.
+
+**This website.** andmeasure.app has no cookies, analytics or
+advertising. It is hosted by GitHub Pages, which logs visitors' IP
+addresses for security ([GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection)).
+Some pages show a tutorial video as a picture. Nothing is loaded from
+YouTube until you tap it; then YouTube's player loads in its
+privacy-enhanced mode (youtube-nocookie.com) and plays the video, under
+[Google's privacy policy](https://policies.google.com/privacy).
 
 **Children.** The app is not directed at children.
 
