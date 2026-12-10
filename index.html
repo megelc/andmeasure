@@ -38,14 +38,33 @@
       "@type": "WebSite",
       "@id": "https://andmeasure.app/#website",
       "name": "AndMeasure",
+      "alternateName": ["AndMeasure app", "andmeasure.app"],
       "url": "https://andmeasure.app/",
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "publisher": { "@id": "https://andmeasure.app/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://andmeasure.app/#organization",
+      "name": "AndMeasure",
+      "url": "https://andmeasure.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://andmeasure.app/assets/icon-192.png",
+        "width": 192,
+        "height": 192
+      },
+      "email": "support@andmeasure.app",
+      "sameAs": [
+        "https://www.youtube.com/@AndMeasure",
+        "https://play.google.com/store/apps/details?id=com.megelc.andmeasure"
+      ]
     },
     {
       "@type": "SoftwareApplication",
       "name": "AndMeasure",
-      "alternateName": "AndMeasure (Area & Distance)",
-      "description": "Measure land area and distance on a map, in acres, hectares or local units.",
+      "alternateName": "AndMeasure: Land Area Measure",
+      "description": "Distance and area measurement on a map: land area calculator in acres, hectares, guntha, cent and more.",
       "operatingSystem": "Android 6.0 or later",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://andmeasure.app/",
@@ -73,6 +92,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
+      "publisher": { "@id": "https://andmeasure.app/#organization" },
       "author": {
         "@type": "Person",
         "name": "Mikkel Christensen"
