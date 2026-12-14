@@ -8,6 +8,9 @@
  *                  of the amount (a kanal is 20 marla of either size)
  * and holds #amount, and either #size (a select whose values are square
  * feet per unit, or "other" for #custom) or data-ft2 (one fixed size).
+ * With data-size-for="out", the amount has the fixed data-ft2 and #size is
+ * the size of an output unit instead: "size:Bigha" in data-out shows the
+ * amount in that unit, and data-size-unit names it for the messages.
  * The numbers are those of the land unit converter and the app.
  */
 (function () {
@@ -21,6 +24,9 @@
     ha: ['Hectare', 1e4 / M2_PER_FT2],
     guntha: ['Guntha', 1089],
     cent: ['Cent (decimal)', 435.6],
+    centplain: ['Cent', 435.6],
+    are: ['Are (100 m²)', 100 / M2_PER_FT2],
+    killa: ['Killa', 43560],
     perch: ['Perch', 272.25],
     marla: ['Marla (272.25 ft²)', 272.25],
     kanal: ['Kanal (5,445 ft²)', 5445],
@@ -33,6 +39,8 @@
   var unitName = form.getAttribute('data-unit') || 'unit';
   var outKeys = (form.getAttribute('data-out') || 'ft2,yd2,m2,acre,ha').split(',');
   var fixed = Number(form.getAttribute('data-ft2'));
+  var sizeForOut = form.getAttribute('data-size-for') === 'out';
+  var sizeName = form.getAttribute('data-size-unit') || unitName;
   var amount = document.getElementById('amount');
   var size = document.getElementById('size');
   var customField = document.getElementById('custom-field');
@@ -76,20 +84,26 @@
     return x.toLocaleString('en-US', { maximumFractionDigits: a >= 1000 ? 2 : 4 });
   }
 
-  // Square feet in one unit, or NaN while a typed size is missing.
-  function unitSize() {
+  // Square feet in one unit of #size, or NaN while a typed size is missing.
+  function selectedSize() {
     if (!size) return fixed;
     if (size.value === 'other') return parseAmount(custom.value);
     return Number(size.value);
   }
 
+  // Square feet in one unit of the amount.
+  function unitSize() {
+    return sizeForOut ? fixed : selectedSize();
+  }
+
   function render() {
     if (customField) customField.hidden = !size || size.value !== 'other';
     var each = unitSize();
+    var chosen = selectedSize();
     if (per) {
-      per.textContent = isNaN(each) || each === 0
-          ? 'Type the size of a ' + unitName + ' where your land is, in square feet.'
-          : 'One ' + unitName + ' here is ' + fmt(each) + ' ft².';
+      per.textContent = isNaN(chosen) || chosen === 0
+          ? 'Type the size of a ' + sizeName + ' where your land is, in square feet.'
+          : 'One ' + sizeName + ' here is ' + fmt(chosen) + ' ft².';
     }
     results.textContent = '';
     var value = parseAmount(amount.value);
@@ -99,9 +113,9 @@
           : 'That is not a number. Type it like 2.5 or 1,000';
       return;
     }
-    if (isNaN(each) || each === 0) {
+    if (isNaN(chosen) || chosen === 0) {
       status.textContent = !custom || custom.value.trim() === '' ? ''
-          : each === 0 ? 'Type a size bigger than 0' : 'That is not a number. Type the square feet like 1000';
+          : chosen === 0 ? 'Type a size bigger than 0' : 'That is not a number. Type the square feet like 1000';
       return;
     }
     status.textContent = '';
@@ -109,8 +123,11 @@
     outKeys.forEach(function (key) {
       // "x20:Marla" is the amount times 20 and "d20:Kanal" the amount
       // over 20: a kanal is 20 marla whatever size of marla is used.
+      // "size:Bigha" is the amount in units of #size's size.
       var ratio = /^([xd])(\d+):(.+)$/.exec(key);
-      var u = ratio ? [ratio[3], ratio[1] === 'x' ? each / Number(ratio[2]) : each * Number(ratio[2])] : OUT[key];
+      var sized = /^size:(.+)$/.exec(key);
+      var u = sized ? [sized[1], chosen]
+          : ratio ? [ratio[3], ratio[1] === 'x' ? each / Number(ratio[2]) : each * Number(ratio[2])] : OUT[key];
       if (!u) return;
       var li = document.createElement('li');
       var name = document.createElement('span');

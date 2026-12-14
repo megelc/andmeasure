@@ -5,6 +5,15 @@ description: "The Google Maps app measures distance, not area. Four ways to get 
 permalink: /measure-area-on-google-maps/
 alt_en: /measure-area-on-google-maps/
 alt_hi: /hi/mobile-se-jamin-kaise-nape/
+faq:
+  - q: "Can Google Maps measure area?"
+    a: "Not in the Google Maps app or on its website: Measure distance gives the length of a path, not the area inside it. Google My Maps and Google Earth measure areas, and so do apps that work on the Google map, such as AndMeasure."
+  - q: "How do I get the area in bigha, guntha or cent?"
+    a: "AndMeasure gives guntha and cent directly, and the 14,400 ft² bigha: choose the unit in its settings. If you have the area in another unit, convert it with the <a href=\"/land-unit-converter/\">land unit converter</a>. A bigha differs from state to state, so see <a href=\"/bigha-to-square-feet/\">bigha to square feet</a> for the one used where your land is."
+  - q: "Is there an AndMeasure app for iPhone?"
+    a: "No, AndMeasure is for Android only (Android 6.0 or later). On an iPhone, use the Measure tool in the Google Earth app."
+  - q: "Do I need the internet?"
+    a: "For the map, yes: the satellite picture comes from Google over the internet. Your position comes from the phone's GPS."
 ---
 <script type="application/ld+json">
 {
@@ -97,19 +106,10 @@ alt_hi: /hi/mobile-se-jamin-kaise-nape/
 <p>Satellite pictures can be a few years old, or slightly out of line with the ground. A walk with GPS is exact to a few meters, and AndMeasure says after each walk how close the area is likely to be.</p>
 <p>None of these is a survey. For property boundaries, a land sale or official documents, use a licensed surveyor or your official land records.</p>
 
-<div class="cta-box">
-  <p><strong>Measure your field now.</strong> AndMeasure is free on Android: area, distance and every land unit. Pro, one payment with no subscription, adds walking the boundary, PDF reports and unlimited saves.</p>
-  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.megelc.andmeasure"><img src="{{ '/assets/google-play-badge.png' | relative_url }}" alt="Get it on Google Play" width="207" height="80" loading="lazy"></a>
-</div>
+{% include play-cta.html text="<strong>Measure your field now.</strong> AndMeasure is free on Android: area, distance and every land unit. Pro, one payment with no subscription, adds walking the boundary, PDF reports and unlimited saves." %}
 
-<h2>Questions</h2>
-<h3>Can Google Maps measure area?</h3>
-<p>Not in the Google Maps app or on its website: Measure distance gives the length of a path, not the area inside it. Google My Maps and Google Earth measure areas, and so do apps that work on the Google map, such as AndMeasure.</p>
-<h3>How do I get the area in bigha, guntha or cent?</h3>
-<p>AndMeasure gives guntha and cent directly, and the 14,400 ft² bigha: choose the unit in its settings. If you have the area in another unit, convert it with the <a href="{{ '/land-unit-converter/' | relative_url }}">land unit converter</a>. A bigha differs from state to state, so see <a href="{{ '/bigha-to-square-feet/' | relative_url }}">bigha to square feet</a> for the one used where your land is.</p>
-<h3>Is there an AndMeasure app for iPhone?</h3>
-<p>No, AndMeasure is for Android only (Android 6.0 or later). On an iPhone, use the Measure tool in the Google Earth app.</p>
-<h3>Do I need the internet?</h3>
-<p>For the map, yes: the satellite picture comes from Google over the internet. Your position comes from the phone's GPS.</p>
+{% include faq.html %}
+
+{% include unit-links.html %}
 
 <script src="{{ '/assets/video.js?v=20261210' | relative_url }}" defer></script>

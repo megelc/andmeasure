@@ -1,0 +1,11 @@
+{%- comment -%} Every land unit page, linked from each of them. {%- endcomment -%}
+{%- assign pages = "/guntha-to-square-feet/|Guntha to square feet;/cent-to-square-feet/|Cent to square feet;/cent-to-acre/|Cent to acre and ares;/marla-to-square-feet/|Marla to square feet;/kanal-to-square-feet/|Kanal to square feet;/killa-to-acre/|Killa to acre;/bigha-to-square-feet/|Bigha to square feet;/bigha-to-cent/|Bigha to cent;/guntha-to-bigha/|Guntha to bigha;/katha-to-square-feet/|Katha to square feet;/perch-to-square-feet/|Perch to square feet;/ground-to-square-feet/|Ground to square feet;/land-unit-converter/|All land units in one converter;/measure-area-on-google-maps/|Measure land area on a map;/|AndMeasure home" | split: ";" -%}
+<nav class="unit-links" aria-labelledby="unit-links-h">
+  <h2 id="unit-links-h">More land unit converters</h2>
+  <ul>
+{%- for entry in pages -%}
+{%- assign parts = entry | split: "|" %}
+    <li><a href="{{ parts[0] | relative_url }}"{% if page.url == parts[0] %} aria-current="page"{% endif %}>{{ parts[1] }}</a></li>
+{%- endfor %}
+  </ul>
+</nav>
