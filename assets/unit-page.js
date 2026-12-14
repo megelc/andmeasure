@@ -115,7 +115,7 @@
     }
     if (isNaN(chosen) || chosen === 0) {
       status.textContent = !custom || custom.value.trim() === '' ? ''
-          : each === 0 ? 'Type a size bigger than 0' : 'That is not a number. Type the square feet like 1000';
+          : chosen === 0 ? 'Type a size bigger than 0' : 'That is not a number. Type the square feet like 1000';
       return;
     }
     status.textContent = '';
