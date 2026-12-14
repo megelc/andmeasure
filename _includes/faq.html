@@ -1,0 +1,22 @@
+{%- comment -%}
+  The page's questions, from its front matter (faq: a list of q and a, where
+  a may hold HTML links), and the same questions as FAQPage data for search
+  engines. Keep each answer in one place: the front matter.
+{%- endcomment -%}
+<h2>Questions</h2>
+{% for item in page.faq %}<h3>{{ item.q }}</h3>
+<p>{{ item.a }}</p>
+{% endfor %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in page.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | strip_html | normalize_whitespace | jsonify }} }
+    }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

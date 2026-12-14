@@ -219,3 +219,14 @@ details p { margin: 10px 0 0; font-size: 17px; line-height: 1.65; color: var(--i
 .video-figure figcaption { margin-top: 8px; font-size: 15px; color: var(--ink-3); }
 .video-pair { display: flex; flex-wrap: wrap; gap: 0 32px; }
 .video-pair .video-figure { flex: 1 1 320px; min-width: 0; margin: 0 0 24px; }
+
+/* Land unit pages: the answer first, the app's button, and the other pages */
+.prose p.answer { margin: 12px 0 0; padding: 14px 18px; border-left: 6px solid var(--accent); background: var(--paper); border-radius: 0 12px 12px 0; font-size: 20px; line-height: 1.45; color: var(--ink); }
+.prose p.answer strong { font-size: 22px; }
+.btn-play { display: inline-flex; align-items: center; gap: 14px; min-height: 56px; padding: 10px 22px; border-radius: 14px; background: var(--accent); color: var(--ink) !important; font-weight: 800; font-size: 18px; line-height: 1.2; text-decoration: none; }
+.btn-play small { display: block; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.btn-play:hover { background: #FFFFFF; text-decoration: underline; }
+@media (max-width: 600px) { .btn-play { flex: 1 1 100%; justify-content: center; } }
+.unit-links ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 24px; }
+.unit-links a { display: block; padding: 10px 0; border-bottom: 1px solid var(--chip); }
+.unit-links a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
