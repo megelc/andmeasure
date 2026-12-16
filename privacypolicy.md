@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 10 December 2026.*
+*Last updated 16 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -24,6 +24,17 @@ anyone else.
 for your Google account, Android includes them in that backup; you can
 switch this off in your phone's settings. Uninstalling the app deletes
 them from the phone.
+
+**Site photos.** If you add photos to a saved measurement, the app keeps
+its own copy on your phone, with the photo's location removed. It uses your
+camera app or Android's photo picker and needs no camera or storage
+permission. The photos are not sent to the developer or anyone else, and
+they are left out of Android's cloud backup.
+
+**Quotes.** If you make quotes, your business details, your prices and
+the quotes, including your clients' names and addresses, are stored on
+your phone and, like your measurements, in Android's backup if it is on.
+A quote is sent only when you share it, to the app you choose.
 
 **Sharing and exports.** When you share a measurement (CSV, KML, picture or
 PDF report), it goes only to the app you choose to share it with.
