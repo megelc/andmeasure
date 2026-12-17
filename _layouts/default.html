@@ -17,7 +17,7 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 {% if page.description %}<meta property="og:description" content="{{ page.description | escape }}">
 {% endif %}<meta property="og:url" content="https://andmeasure.app{{ page.url }}">
-<meta property="og:image" content="https://andmeasure.app/assets/og-image.jpg">
+<meta property="og:image" content="https://andmeasure.app{{ page.og_image | default: '/assets/og-image.jpg' }}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,7 +26,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/favicon-48.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/icon-192.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css?v=20261214' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css?v=20261217' | relative_url }}">
 </head>
 <body>
 <a class="skip" href="#main">{% if page.lang == 'hi' %}सीधे सामग्री पर जाएँ{% else %}Skip to content{% endif %}</a>

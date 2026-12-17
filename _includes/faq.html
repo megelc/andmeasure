@@ -3,7 +3,7 @@
   a may hold HTML links), and the same questions as FAQPage data for search
   engines. Keep each answer in one place: the front matter.
 {%- endcomment -%}
-<h2>Questions</h2>
+<h2>{% if page.lang == 'hi' %}सवाल{% else %}Questions{% endif %}</h2>
 {% for item in page.faq %}<h3>{{ item.q }}</h3>
 <p>{{ item.a }}</p>
 {% endfor %}
