@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 16 December 2026.*
+*Last updated 19 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -35,6 +35,14 @@ they are left out of Android's cloud backup.
 the quotes, including your clients' names and addresses, are stored on
 your phone and, like your measurements, in Android's backup if it is on.
 A quote is sent only when you share it, to the app you choose.
+
+**Backup files.** If you choose Back up to a file, the app writes one file
+with your measurements, photos, prices, quotes (with your clients' names and
+addresses) and business profile, to the place you pick: your phone, a memory
+card, or a cloud storage app such as Google Drive. The file isn't encrypted,
+so keep it where only you can open it. It never goes to the developer.
+When you restore, the file you pick is read on your phone only and is
+never sent anywhere.
 
 **Sharing and exports.** When you share a measurement (CSV, KML, picture or
 PDF report), it goes only to the app you choose to share it with.
