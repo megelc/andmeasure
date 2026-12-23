@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 19 December 2026.*
+*Last updated 23 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -67,6 +67,9 @@ Some pages show a tutorial video as a picture. Nothing is loaded from
 YouTube until you tap it; then YouTube's player loads in its
 privacy-enhanced mode (youtube-nocookie.com) and plays the video, under
 [Google's privacy policy](https://policies.google.com/privacy).
+Links to Google Play carry the name of the page they are on, so that Play
+Console's totals show which pages lead to installs. They hold nothing about
+you.
 
 **Children.** The app is not directed at children.
 
