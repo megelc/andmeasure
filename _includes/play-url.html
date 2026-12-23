@@ -1,0 +1,7 @@
+{%- comment -%}
+The app's Google Play address, with the page it is on as the campaign, so Play Console shows
+which page an install came from: /hi/quotation/ gives "hi-quotation". The home pages (index.html
+and hi/index.html) don't go through Jekyll's templates and have theirs written out.
+{%- endcomment -%}
+{%- assign play_page = page.url | remove_first: '/' | remove: '.html' | append: '|' | remove: '/|' | remove: '|' | replace: '/', '-' -%}
+{{- 'https://play.google.com/store/apps/details?id=com.megelc.andmeasure&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3D' | append: play_page | escape -}}
