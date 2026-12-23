@@ -44,8 +44,9 @@ so keep it where only you can open it. It never goes to the developer.
 When you restore, the file you pick is read on your phone only and is
 never sent anywhere.
 
-**Sharing and exports.** When you share a measurement (CSV, KML, picture or
-PDF report), it goes only to the app you choose to share it with.
+**Sharing and exports.** When you share a measurement (as a picture, a
+PDF report or another file), it goes only to the app you choose to share it
+with.
 
 **Google services.** The app uses Google services, which receive some data
 directly under [Google's privacy policy](https://policies.google.com/privacy):
