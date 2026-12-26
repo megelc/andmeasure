@@ -1,6 +1,6 @@
 # AndMeasure privacy policy
 
-*Last updated 23 December 2026.*
+*Last updated 26 December 2026.*
 
 AndMeasure is made by Mikkel Christensen, Denmark. This policy explains what
 happens to your data when you use the app.
@@ -76,8 +76,12 @@ you.
 
 **Your rights.** The developer holds no personal data about you from the
 app. If you write for support, your email is used only to answer you and
-is deleted when no longer needed. For questions or requests under the
-GDPR, contact: **support@andmeasure.app**.
+is deleted when no longer needed. If you ask, on
+[andmeasure.app/iphone/](https://andmeasure.app/iphone/), to hear if
+AndMeasure comes to the App Store, your email is kept only to send you that
+one message and is deleted after it. If there is no iPhone version by the
+end of 2027, it is deleted then, or sooner if you ask. For questions or
+requests under the GDPR, contact: **support@andmeasure.app**.
 
 **Changes.** Changes to this policy are published on this page with a new
 date.
